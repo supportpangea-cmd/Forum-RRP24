@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Russian RP forum 24/7</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo" onclick="switchTab('forum')">RUSSIAN RP <span>FORUM 24/7</span></div>
+    <div class="nav-group">
+      <button id="navForum" class="active-tab" onclick="switchTab('forum')">Форум</button>
+      <button id="navHelpers" class="secondary" onclick="switchTab('helpers')">Запросы хелперов</button>
+      <button id="navStaff" class="secondary" onclick="switchTab('staff')">Роли и теги</button>
+      <div id="authBar" class="nav-group"></div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div id="tabForum">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h2>Темы форума</h2>
+        <button onclick="toggleCreateTopic()">+ Создать тему</button>
+      </div>
+
+      <div id="createTopicBox" class="card hidden">
+        <h3 style="margin-bottom:12px;">Новая тема</h3>
+        <input type="text" id="topicTitle" placeholder="Заголовок темы">
+        <textarea id="topicText" rows="4" placeholder="Текст сообщения..."></textarea>
+        <input type="text" id="topicImg" placeholder="Ссылка на PNG/JPG (скроется и отобразится как фото)">
+        <div style="display:flex; gap:8px;">
+          <button onclick="createTopic()">Опубликовать</button>
+          <button class="secondary" onclick="toggleCreateTopic()">Отмена</button>
+        </div>
+      </div>
+
+      <div id="topicsListView">
+        <div id="topicsContainer"></div>
+      </div>
+
+      <div id="topicDetailView" class="hidden">
+        <div style="margin-bottom:14px;">
+          <button class="secondary" onclick="backToTopics()">← Назад к темам</button>
+        </div>
+        <h2 id="detailTitle" style="margin-bottom:14px;"></h2>
+        <div id="postsContainer"></div>
+
+        <div class="card" style="margin-top:18px;">
+          <h4 style="margin-bottom:10px;">Ответить в теме</h4>
+          <textarea id="replyText" rows="3" placeholder="Ваш ответ..."></textarea>
+          <input type="text" id="replyImg" placeholder="Ссылка на PNG/JPG (скроется и отобразится как фото)">
+          <button onclick="addReply()">Отправить ответ</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="tabHelpers" class="hidden">
+      <div class="card">
+        <h2 style="margin-bottom:10px;">Запросы хелперов</h2>
+        <input type="text" id="helperReqTitle" placeholder="Тема запроса">
+        <textarea id="helperReqText" rows="2" placeholder="Суть запроса..."></textarea>
+        <button onclick="createHelperRequest()">Отправить запрос</button>
+      </div>
+      <div id="helperRequestsContainer"></div>
+    </div>
+
+    <div id="tabStaff" class="hidden">
+      <div class="card">
+        <h2>Роли, подсвечиваемые теги, галочки и баны</h2>
+      </div>
+      <div id="usersManageContainer"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
