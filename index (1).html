@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Russian RP forum 24/7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-logo" viewBox="0 0 32 32">
+      <path d="M16 2l12 4.5V15c0 7.6-5.1 12.7-12 15C9.100 27.700 4 22.600 4 15V6.500z" fill="currentColor"/>
+      <text x="16" y="21" text-anchor="middle" font-size="14" font-weight="800" font-family="Arial, sans-serif" fill="#0b0c10">R</text>
+    </symbol>
+    <symbol id="i-verified" viewBox="0 0 24 24">
+      <path d="M12 1.800l2.600 1.900 3.200-.2 1 3 2.600 1.900-.9 3.100.9 3.100-2.600 1.900-1 3-3.200-.2-2.600 1.900-2.600-1.900-3.200.2-1-3-2.600-1.900.9-3.100-.9-3.100 2.600-1.900 1-3 3.200.2z" fill="currentColor"/>
+      <path d="M8 12.300l2.700 2.700 5.500-5.500" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="i-google" viewBox="0 0 48 48">
+      <path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/>
+      <path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/>
+      <path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/>
+      <path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/>
+    </symbol>
+    <symbol id="i-forum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.100 9a3 3 0 0 1 5.800 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+    <symbol id="i-ban" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M4.900 4.900l14.200 14.200"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  </defs>
+</svg>
+
+<!-- ЭКРАН ВХОДА И РЕГИСТРАЦИИ -->
+<main id="authScreen" class="auth">
+  <div class="auth-card">
+    <div class="brand big">
+      <svg class="ico logo"><use href="#i-logo"/></svg>
+      <div>
+        <h1>Russian RP forum</h1>
+        <span class="brand-sub">24/7</span>
+      </div>
+    </div>
+
+    <div id="authBox">
+      <div class="tabs">
+        <button type="button" id="tabLogin" class="active">Вход</button>
+        <button type="button" id="tabRegister">Регистрация</button>
+      </div>
+
+      <form id="authForm" novalidate>
+        <label id="nickRow" class="hidden">Игровой никнейм
+          <input id="nick" type="text" maxlength="24" placeholder="Name_Surname" autocomplete="nickname">
+        </label>
+        <label>Email
+          <input id="email" type="email" autocomplete="email" placeholder="mail@example.com">
+        </label>
+        <label>Пароль
+          <input id="password" type="password" autocomplete="current-password" placeholder="Минимум 6 символов">
+        </label>
+        <div id="authError" class="error hidden"></div>
+        <button id="authSubmit" class="btn primary wide" type="submit">Войти</button>
+      </form>
+
+      <div class="divider"><span>или</span></div>
+
+      <button id="googleBtn" class="btn google wide" type="button">
+        <svg class="ico"><use href="#i-google"/></svg>Войти через Google
+      </button>
+    </div>
+
+    <div id="verifyBox" class="hidden">
+      <h2>Подтвердите почту</h2>
+      <p class="muted">Мы отправили письмо со ссылкой подтверждения. После подтверждения нажмите «Я подтвердил».</p>
+      <div id="verifyError" class="error hidden"></div>
+      <div class="stack">
+        <button id="verifyDone" class="btn primary wide" type="button">Я подтвердил</button>
+        <button id="verifyResend" class="btn wide" type="button">Отправить письмо повторно</button>
+        <button id="verifyLogout" class="btn ghost wide" type="button">Выйти</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- ПРИЛОЖЕНИЕ -->
+<div id="app" class="hidden">
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#/">
+        <svg class="ico logo"><use href="#i-logo"/></svg>
+        <span>Russian RP forum <b>24/7</b></span>
+      </a>
+      <nav class="nav">
+        <a href="#/" data-nav="forum"><svg class="ico"><use href="#i-forum"/></svg><span>Форум</span></a>
+        <a href="#/helper" data-nav="helper"><svg class="ico"><use href="#i-help"/></svg><span>Запросы хелперов</span></a>
+        <a href="#/admin" data-nav="admin" id="navAdmin" class="hidden"><svg class="ico"><use href="#i-shield"/></svg><span>Панель ролей</span></a>
+      </nav>
+      <div class="me">
+        <div id="meBox"></div>
+        <button id="logoutBtn" class="btn icon" type="button" title="Выйти" aria-label="Выйти"><svg class="ico"><use href="#i-logout"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <div id="banBanner" class="banner hidden">
+    <svg class="ico"><use href="#i-ban"/></svg>
+    Ваш аккаунт заблокирован. Вы не можете создавать темы, писать ответы и отправлять запросы хелперам.
+  </div>
+
+  <main class="wrap main">
+
+    <!-- ФОРУМ -->
+    <section id="view-forum">
+      <div class="section-head">
+        <h2>Темы</h2>
+        <button id="newTopicBtn" class="btn primary" type="button" data-guard>
+          <svg class="ico"><use href="#i-plus"/></svg>Новая тема
+        </button>
+      </div>
+
+      <form id="topicForm" class="card form hidden">
+        <label>Заголовок
+          <input id="topicTitle" type="text" maxlength="100" placeholder="Заголовок темы">
+        </label>
+        <label>Текст
+          <textarea id="topicText" rows="6" maxlength="5000" placeholder="Текст темы. Ссылки на изображения (.png, .jpg, .jpeg, .gif, .webp) отображаются картинкой."></textarea>
+        </label>
+        <div class="row-end">
+          <button id="topicCancel" class="btn ghost" type="button">Отмена</button>
+          <button class="btn primary" type="submit" data-guard>Опубликовать</button>
+        </div>
+      </form>
+
+      <div id="topicList" class="list"></div>
+    </section>
+
+    <!-- ТЕМА -->
+    <section id="view-topic" class="hidden">
+      <a class="back" href="#/"><svg class="ico"><use href="#i-back"/></svg>К списку тем</a>
+      <div id="topicHead"></div>
+      <div id="postsList" class="list"></div>
+      <form id="replyForm" class="card form">
+        <label>Ваш ответ
+          <textarea id="replyText" rows="4" maxlength="3000" placeholder="Напишите ответ" data-guard></textarea>
+        </label>
+        <div class="row-end">
+          <button class="btn primary" type="submit" data-guard><svg class="ico"><use href="#i-send"/></svg>Отправить</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ЗАПРОСЫ ХЕЛПЕРОВ -->
+    <section id="view-helper" class="hidden">
+      <div class="section-head"><h2>Запросы хелперов</h2></div>
+
+      <form id="reqForm" class="card form">
+        <label>Новый запрос
+          <textarea id="reqText" rows="4" maxlength="2000" placeholder="Опишите вопрос или проблему" data-guard></textarea>
+        </label>
+        <div class="row-end">
+          <button class="btn primary" type="submit" data-guard><svg class="ico"><use href="#i-send"/></svg>Отправить запрос</button>
+        </div>
+      </form>
+
+      <div id="reqInboxWrap" class="hidden">
+        <div class="section-head sub">
+          <h3>Входящие запросы</h3>
+          <div class="seg">
+            <button type="button" id="filterAll" class="active">Все</button>
+            <button type="button" id="filterOpen">Без ответа</button>
+          </div>
+        </div>
+        <div id="reqInbox" class="list"></div>
+      </div>
+
+      <div class="section-head sub"><h3>Мои запросы</h3></div>
+      <div id="reqMine" class="list"></div>
+    </section>
+
+    <!-- ПАНЕЛЬ РОЛЕЙ -->
+    <section id="view-admin" class="hidden">
+      <div class="section-head">
+        <h2>Панель ролей</h2>
+        <input id="adminSearch" class="search" type="search" placeholder="Поиск по нику или email">
+      </div>
+      <div id="adminList" class="list"></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- ПРОФИЛЬ -->
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button id="modalClose" class="btn icon modal-x" type="button" aria-label="Закрыть"><svg class="ico"><use href="#i-close"/></svg></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
